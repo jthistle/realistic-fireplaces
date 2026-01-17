@@ -1,0 +1,10 @@
+{
+  "Name": "Realistic Fireplaces",
+  "Author": "jumb0t",
+  "Version": "1.0.0",
+  "Description": "Makes fireplaces burn out to embers when left unattended.",
+  "UniqueID": "jumb0t.realisticfireplaces",
+  "EntryDll": "realisticfireplaces.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
